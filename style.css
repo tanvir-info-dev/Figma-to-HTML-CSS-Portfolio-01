@@ -15,16 +15,32 @@
     --spacing-m: 30px;
     --spacing-m2: 36px;
     --spacing-lg: 50px;
+    --spacing-xl: 130px;
 
 }
 .container{
     max-width: 1140px;
     margin: 0 auto;
 }
+.section_title{
+    font-size: 35px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--dark-color);
+}
+.section_subtitle{
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 400;
+    color: var(--gray-color);
+    text-align: center;
+    margin-top: var(--spacing-m);
+}
 .btn_1,
 .btn_2{
     padding: var(--spacing-sm) var(--spacing-m2);
     border-radius: 5px;
+    max-width: fit-content;
 }
 .btn_1 a,
 .btn_2 a{
@@ -121,4 +137,183 @@ nav .menu ul{
     font-weight: 700;
     letter-spacing: 33%;
     color: rgba(24, 24, 24, 15%);
+}
+
+/* ================ About Section ================ */
+
+.about{
+    padding-top: var(--spacing-xl);
+}
+.about_wrapper{
+    background-color: var(--soft-bg-color);
+    padding: 131px 157px 131px 156px;
+    border-radius: 10px;
+}
+.about_content{
+    margin-top: var(--spacing-m);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.info_card h4,
+.info_card p{
+    font-size: 20px;
+    line-height: 30px;
+    text-align: center;
+}
+.info_card h4{
+    font-weight: 400;
+    color: var(--gray-color);
+}
+.info_card p{
+    font-weight: 700;
+    color: var(--dark-gray-color);
+}
+
+/* ================ Service Section ================ */
+
+.service{
+    padding-top: var(--spacing-xl);
+}
+.service .section_head .section_subtitle{
+    max-width: 909px;
+    margin: var(--spacing-m) auto 0px auto;
+}
+.service_card_wrapper{
+    display: flex;
+    gap: 24px;
+    margin-top: var(--spacing-lg);
+}
+.s_card{
+    padding: var(--spacing-m);
+    box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 6%);
+}
+.s_card h4{
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark-color);
+    margin: 30px 0px 20px 0px;
+}
+.s_card p{
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--gray-color);
+    line-height: 28px;
+}
+
+/* ================ Resume Section ================ */
+
+.resume{
+    padding-top: var(--spacing-xl);
+}
+.resume_card_wrapper{
+    padding-top: var(--spacing-xl);
+    display: flex;
+    column-gap: 24px;
+    margin-bottom: var(--spacing-lg);
+}
+.r_card_col h3{
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--dark-gray-color);
+}
+.r_card_col_wrapper{
+    margin-top: var(--spacing-m);
+    display: flex;
+    flex-direction: column;
+    row-gap: var(--spacing-m);
+}
+.r_card{
+    padding: 0px 47px 30px 0px;
+    border-bottom: 1px solid #D1D1D1;
+}
+.r_card:nth-child(3){
+    border-bottom: none;
+}
+.r_card h4{
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--dark-gray-color);
+}
+.r_card h6{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--gray-color);
+    margin: 10px 0px 20px 0px;
+}
+.r_card p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+    color: var(--gray-color);
+}
+.resume_wrapper .btn_1{
+    margin: 0 auto;
+}
+
+/* ================ Contact Section ================ */
+
+.contact{
+    background-color: var(--soft-bg-color);
+    margin-top: 113px;
+    padding: var(--spacing-xl) 0;
+}
+.contact_wrapper{
+    display: flex;
+    column-gap: 117px;
+}
+.contact_wrapper h2{
+    font-size: 35px;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+.contact_content{
+    width: 562px;
+}
+.contact_content p{
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+    color: var(--dark-gray-color);
+    padding: 20px 0px 30px 0px;
+}
+.contact_content .social_icons{
+    display: flex;
+    column-gap: 24px;
+}
+.contact_content .social_icons i{
+    color: var(--primary-color);
+    font-size: 18px;
+}
+.contact_form{
+    width: 461px;
+}
+.contact_form form{
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 24px;
+}
+.contact_form form input,
+.contact_form form textarea{
+    background-color: white;
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+    color: var(--dark-color);
+    border: none;
+    padding: 18px 0px 18px 30px;
+    width: 100%;
+    border-radius: 5px;
+}
+.contact_form form input:nth-child(4){
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    width: fit-content;
+    padding: 18px 39px;
+}
+.contact_form form textarea{
+    height: 180px;
 }
